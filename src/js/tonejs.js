@@ -1,6 +1,6 @@
 import * as Tone from "tone.js";
 
-let freq = "C4"
+let freq = "C4";
 
 const toneSweep = async (toFreq) => {
 	await Tone.start();

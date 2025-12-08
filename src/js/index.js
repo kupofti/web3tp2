@@ -41,8 +41,6 @@ const cubeFlip = (axis, qturns) => {
 	requestAnimationFrame(updateMetrics);
 }();
 
-console.log(Object.keys(cube))
-
 $("#xFlipMinus").addEventListener("click", () => cubeFlip("x", -1));
 $("#xFlipPlus").addEventListener("click", () => cubeFlip("x", 1));
 $("#zFlipMinus").addEventListener("click", () => cubeFlip("z", -1));
