@@ -24,6 +24,8 @@ body {
 }
 .zdogContainer {
 	grid-area: 2/3/4/5;
+
+	container-type: size;
 }
 :is(.chartContainer, .zdogContainer, .flipperContainer) {
 	display: grid;
@@ -40,7 +42,7 @@ body {
 }
 
 .zdogContainer > canvas {
-	width: cqmin;
+	width: min(100cqw, 100cqh);
 }
 
 .flipperContainer {

@@ -1,6 +1,4 @@
-import { VFX, shaders } from "https://esm.sh/@vfx-js/core";
-
-console.log(shaders);
+import { VFX } from "vfxjs";
 
 const vfx = new VFX();
 
