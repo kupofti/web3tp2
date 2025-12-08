@@ -15,16 +15,52 @@
             "imports": {            
                 "animejs": "./node_modules/animejs/dist/modules/index.js",
                 "chart.js": "./node_modules/chart.js/dist/chart.js",
-                "@kurkle/color": "./node_modules/@kurkle/color/dist/color.esm.js"
+                "@kurkle/color": "./node_modules/@kurkle/color/dist/color.esm.js",
+                "maplibre-gl": "https://esm.sh/maplibre-gl@5.13.0",
+                "tone.js": "https://esm.sh/tone@15.1.22"
             }
         }
     </script>
+
+    <script src="./node_modules/zdog/dist/zdog.dist.js"></script>
 
     <script type="module" src="./src/js/index.js" defer></script>
 </head>
 
 <body>
-
+    <div class="chartContainer">
+        <canvas id="chart"></canvas>
+    </div>
+    <div class="zdogContainer">
+        <canvas id="zdog" width="200" height="200"></canvas>
+    </div>
+    <div class="flipperContainer">
+        <div>
+            <div class="d-flex">
+                <button id="xFlipMinus">
+                    <i class="bi bi-arrow-left-square-fill"></i>
+                </button>
+                <button id="xFlipPlus">
+                    <i class="bi bi-arrow-right-square-fill"></i>
+                </button>
+            </div>
+            <div class="d-flex">
+                <button id="zFlipMinus">
+                    <i class="bi bi-arrow-left-circle-fill"></i>
+                </button>
+                <button id="zFlipPlus">
+                    <i class="bi bi-arrow-right-circle-fill"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+    <div class="mapContainer" id="mapContainer"></div>
+    <div class="radarContainer">
+        <canvas id="radarChart"></canvas>
+    </div>
+    <div class="radarContainer">
+        <canvas id="radarChart2"></canvas>
+    </div>
 </body>
 
 </html>
